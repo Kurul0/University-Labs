@@ -1,6 +1,6 @@
 students = []
 
-with open('E:\\Codding\\University-Labs\\Programming_part2\\Lab 11\\Students.txt', mode='r', encoding='utf-8') as f1:
+with open('E:\\University-Labs\\Programming_part2\\Lab 11\\Students.txt', mode='r', encoding='utf-8') as f1:
     for line in f1:
         if not line.strip():
             continue
