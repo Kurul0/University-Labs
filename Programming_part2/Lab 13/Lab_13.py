@@ -2,7 +2,7 @@ class Node:
     def __init__(self, data):             # конструктор вузла
         self.data = data                  # збереження символу
         self.next = None                  # порожній вказівник
-    
+
 class Queue: 
     def __init__(self):                   # конструктор черги
         self.head = None                  # вказівник на початок
@@ -32,7 +32,7 @@ class Queue:
 
 q = Queue()                               # створення екземпляра черги
 
-with open("E:\\Codding\\University-Labs\\Programming_part2\\Lab 13\\Text.txt", "r") as file:
+with open("E:\\University-Labs\\Programming_part2\\Lab 13\\Text.txt", "r") as file:
     tokens = file.read().split()          # зчитування та розбиття тексту
 
 for item in tokens:                       # перебір кожного символу з файлу

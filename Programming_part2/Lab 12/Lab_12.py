@@ -6,7 +6,7 @@ class Node:
 header = Node(None)                   # створення ланки-заголовка
 current = header                      # створення каретки
 
-with open("E:\\Codding\\University-Labs\\Programming_part2\\Lab 12\\Text.txt", "r", encoding="utf-8") as file:
+with open("E:\\University-Labs\\Programming_part2\\Lab 12\\Text.txt", "r", encoding="utf-8") as file:
     text = file.read()
 
 for char in text:                     # перебір символів
